@@ -27,6 +27,7 @@ If time:
 
 **Afternoon:**
 
+- Explore pytest and testing in Python
 - Look at previous ML group projects for inspiration
 - Agree on technology approach: Tensorflow or python scikit learn?
 
