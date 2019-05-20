@@ -1,4 +1,4 @@
-# Full stack MVP completed (from user input to model prediction)
+# Full stack MVP completed- from user input to model prediction
 
 ## Output 
 Our model can now predict a canvas drawing made by user (with clicking and holding mouse). 
