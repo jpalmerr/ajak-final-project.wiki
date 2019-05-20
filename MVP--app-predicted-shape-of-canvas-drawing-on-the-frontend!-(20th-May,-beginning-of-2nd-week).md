@@ -9,10 +9,10 @@ Our model can now predict a canvas drawing made by user (with clicking and holdi
 ### Choice of feature testing:
 - Originally we had 2 options to connect front end (canvas) with backend, 1) using a flask api and vue js which interacts with the api with json data. 2) using flask only and use a 'normal' html post request to communicate with server. The issue with option 2 was originally that we didn't find a way to feature test the app, for example with capybara. However, after spending 1 hour on the 'Splinter' framework, we managed to make a sample test on the sample app, and knowing that feature test is feasible, we decided to go for the 2nd option. This is also due to the fact that there is only until Wednesday evening to finish the app and the 2nd option is simpler.
 
-## Using Fabric.js to implement canvas
+### Using Fabric.js to implement canvas
 - Originally our canvas was a long list of code that didn't work. Hence, we went about looking for an existing library, and found one which was called Fabric. Initially we just tried to install by npm, but that didn't work across all machines of the team. And then we found a CDN link for it, which much simplified things. Hence, we implemented the CDN and it draws a canvas without much code! This was a breakthrough because otherwise we had to manually type out a lot of code just to draw a canvas. Using Fabric.js saved us much time and propelled us to move on to the more important part- connecting with backend. 
 
-# Connecting with backend with AJAX post call to '/predict'
+### Connecting with backend with AJAX post call to '/predict'
 - This looked simple as its just an AJAX call, however, we were met with difficulty as nothing would respond from the server after we implemented a return for the post request. This was due to the fact that we didn't clear cache in browser after changes to main.py file, which made the server not returning anything. 
 
 On the server side we implemented the following to make a prediction on the data received: 
