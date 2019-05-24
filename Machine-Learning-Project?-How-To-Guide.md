@@ -52,7 +52,7 @@ There are many mathematical approaches to measure model performance; but it is i
 
 It is important also to randomise the dataset, so order doesn't have an impact on the model training process.
 
-The rule of thumb is generally 90% of data training / 10% dataset for testing, but we have also seen 75% / 25% split as well as 80%/ 20% split.
+The rule of thumb is generally 90% of data training / 10% dataset for testing, but we have also seen 75% / 25% split as well as 80%/ 20% split, so a better approach would be to evaluate accuracy
 
 **7. Model Training**
 
