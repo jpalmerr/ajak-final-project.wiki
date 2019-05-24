@@ -17,6 +17,8 @@ N.B. You may not need all of your dataset - be aware of model biases etc.
 
 **3. Which modelling approach is suitable for the domain you're working in?**
 
+Are you going to let the model learn by itself (unsupervised learning), or are you going to guide the ML training through (supervised learning)? 
+
 Here's a good link to choosing the suitable estimator for your project:
 
 **Machine Learning Map:**
@@ -38,11 +40,27 @@ Ok, data is never in the form you want it to be...there will be some data proces
 ...There are so many options out there. Best to explore for yourself.
 Tensorflow and Keras is a good option, as well as Sci-Kit Learn :) There are pros and cons for the technologies you choose. If you want, you can even set up a CoLab notebook (it's like a Jupyter notebook), so you can experiment a bit.
 
+If you want a quick run down on the Machine Learning, checkout the crash course in ML from Google: https://developers.google.com/machine-learning/crash-course/
+
 **6. Data Splitting**
+
+Once you have your dataset ready, a consideration is splitting your dataset into a training and a testing dataset.
+
+The training dataset is the dataset your ML model will train on; your testing dataset is the dataset your ML model will be tested against to check how well the model is performing. 
+
+There are many mathematical approaches to measure model performance; but it is important to be aware of model overfitting - in this case, the model will be overfitting/biased to the training dataset.
+
+It is important also to randomise the dataset, so order doesn't have an impact on the model training process.
+
+The rule of thumb is generally 90% of data training / 10% dataset for testing, but we have also seen 75% / 25% split as well as 80%/ 20% split.
 
 **7. Model Training**
 
+
+
 **8. Model Fitting**
+
+
 
 **9. Model Tuning**
 
